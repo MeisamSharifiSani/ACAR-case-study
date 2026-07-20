@@ -1,0 +1,27 @@
+{
+ "intent": {
+  "I2": [
+   "energy-first",
+   "Minimize energy per delivered bit while keeping safety-message delivery above 90 percent."
+  ]
+ },
+ "model": "qwen2.5:7b-instruct",
+ "temperature": 0.0,
+ "prompt_sha256": "3fadb64a107d946755923d8f90cc355f3f6498cbc5241a3c022d741604f79603",
+ "raw_response": "{\"alpha\": [0.4, 0.2, 0.3, 0.1], \"gamma_min_db\": 6.0, \"h_max\": 8, \"pi_cls\": {\"safety\": 0.9, \"nonsafety\": 0.1}}",
+ "issues": [],
+ "phi": {
+  "alpha": [
+   0.4,
+   0.2,
+   0.3,
+   0.1
+  ],
+  "gamma_min_db": 6.0,
+  "h_max": 8,
+  "pi_cls": {
+   "safety": 0.9,
+   "nonsafety": 0.1
+  }
+ }
+}

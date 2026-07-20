@@ -1,0 +1,68 @@
+# =============================================================================
+# ACAR Case Study — Highway scenario configuration
+# Single source of truth for the Highway column of Table VII.
+# =============================================================================
+
+scenario:
+  name: highway
+  description: "3 km highway, 3 lanes per direction"
+
+mobility:
+  tool: "SUMO 1.27.1"
+  car_following: "Krauss (SUMO default)"
+  lane_change: "LC2013 (SUMO default)"
+  length_m: 3000
+  lanes_per_direction: 3
+  speed_limit_kmh: 120               # highway speed range 80-120 km/h
+  speed_factor: "normc(0.85,0.10,0.67,1.0)"
+  signalized: false
+  sim_end_s: 700
+  warmup_s: 100
+  step_length_s: 0.1
+  vehicle_counts: [20, 40, 60, 80]
+
+channel:
+  carrier_frequency_hz: 5.9e+9
+  path_loss:
+    model: two_ray
+    antenna_height_tx_m: 1.5
+    antenna_height_rx_m: 1.5
+    reference_distance_m: 1.0
+  shadowing:
+    model: lognormal_spatially_correlated
+    sigma_db: 4.0                    # highway: 4-6 dB (Sec. II)
+    decorrelation_distance_m: 50
+  fading:
+    model: rician
+    k_db: 8.0
+  los:
+    assignment: probabilistic_per_link
+    p_los: 0.90                      # 10% NLoS probability
+
+access:
+  standard: "3GPP NR V2X Mode 2 (system-level abstraction, TR 38.885)"
+  band: "5.9 GHz ITS"
+  numerology_mu: 1
+  bandwidth_hz: 20.0e+6
+  tx_power_dbm: 23
+  noise_figure_db: 9
+  max_range_m: 500                 # neighbor-discovery cutoff (pre-SINR)
+  n_subchannels: 5                 # NR V2X Mode 2 resource-pool subchannels
+
+traffic:
+  classes:
+    safety:
+      size_bytes: 300
+      rate_hz: 10
+      deadline_ms: 100
+    nonsafety:
+      size_bytes: 1500
+      arrival: poisson
+      mean_rate_hz: 2
+      deadline_ms: null
+
+experiment:
+  eval_runs: 20
+  training_seeds: 5
+  base_seed: 42
+  confidence: 0.95

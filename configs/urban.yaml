@@ -1,0 +1,74 @@
+# =============================================================================
+# ACAR Case Study — Urban scenario configuration
+# This file is the single source of truth for the Urban column of Table VII.
+# Any value changed here MUST be reflected in the paper table, never the
+# other way around.
+# =============================================================================
+
+scenario:
+  name: urban
+  description: "1.5 km x 1.5 km signalized Manhattan grid (4x4 intersections)"
+
+mobility:
+  tool: "SUMO 1.27.1"                # recorded from the actual installation
+  car_following: "Krauss (SUMO default)"
+  lane_change: "LC2013 (SUMO default)"
+  grid_intersections: 4              # 4x4 nodes
+  grid_spacing_m: 500                # -> 1.5 km x 1.5 km span
+  lanes_per_edge: 2
+  speed_limit_kmh: 50                # urban speed range 20-50 km/h
+  speed_factor: "normc(0.8,0.15,0.4,1.0)"   # vehicle-to-vehicle speed variation
+  signalized: true
+  sim_end_s: 700
+  warmup_s: 100                      # analysis window = [100, 700] s
+  step_length_s: 0.1
+  vehicle_counts: [30, 60, 90, 120]  # density sweep (active vehicles, capped)
+
+channel:
+  # Executable specification of Section II-C (urban column).
+  # Values follow the measurement-based studies cited in Section II.
+  carrier_frequency_hz: 5.9e+9
+  path_loss:
+    model: dual_slope
+    n1: 2.1                          # LoS exponent
+    n2: 3.8                          # NLoS exponent
+    critical_distance_m: 200
+    reference_distance_m: 1.0
+  shadowing:
+    model: lognormal_spatially_correlated
+    sigma_db: 7.0                    # dense urban NLoS: 7-10 dB (Sec. II)
+    decorrelation_distance_m: 20
+  fading:
+    model: nakagami
+    m: 1.5
+  los:
+    assignment: probabilistic_per_link
+    p_los: 0.40                      # 60% NLoS probability
+
+access:
+  standard: "3GPP NR V2X Mode 2 (system-level abstraction, TR 38.885)"
+  band: "5.9 GHz ITS"
+  numerology_mu: 1                   # 30 kHz SCS
+  bandwidth_hz: 20.0e+6
+  tx_power_dbm: 23
+  noise_figure_db: 9
+  max_range_m: 500                 # neighbor-discovery cutoff (pre-SINR)
+  n_subchannels: 5                 # NR V2X Mode 2 resource-pool subchannels
+
+traffic:
+  classes:
+    safety:
+      size_bytes: 300
+      rate_hz: 10
+      deadline_ms: 100
+    nonsafety:
+      size_bytes: 1500
+      arrival: poisson
+      mean_rate_hz: 2
+      deadline_ms: null              # delay-tolerant
+
+experiment:
+  eval_runs: 20
+  training_seeds: 5
+  base_seed: 42                      # run k uses seed = base_seed + k
+  confidence: 0.95

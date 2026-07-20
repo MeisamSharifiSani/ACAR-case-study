@@ -1,0 +1,15 @@
+scenario: urban
+n_vehicles: 120
+seed: 42
+sumo_version: SUMO 1.27.1
+commands:
+- C:\sumo-1.27.1\bin\netgenerate.exe --grid --grid.number 4 --grid.length 500 --default.lanenumber
+  2 --default.speed 13.89 --tls.guess true --no-turnarounds true --output-file C:\acar-case-study\data\traces\urban_n120_seed42\net.net.xml
+- C:\Users\meisa\AppData\Local\Programs\Python\Python313-arm64\python.exe C:\sumo-1.27.1\tools\randomTrips.py
+  -n C:\acar-case-study\data\traces\urban_n120_seed42\net.net.xml -r C:\acar-case-study\data\traces\urban_n120_seed42\routes.rou.xml
+  -b 0 -e 700 -p 0.7 --seed 42 --validate --trip-attributes type="car"
+- C:\sumo-1.27.1\bin\sumo.exe --net-file C:\acar-case-study\data\traces\urban_n120_seed42\net.net.xml
+  --route-files C:\acar-case-study\data\traces\urban_n120_seed42\routes.rou.xml --additional-files
+  C:\acar-case-study\data\traces\urban_n120_seed42\vtypes.add.xml --begin 0 --end
+  700 --step-length 0.1 --max-num-vehicles 120 --seed 42 --fcd-output C:\acar-case-study\data\traces\urban_n120_seed42\trace.fcd.xml
+  --fcd-output.attributes id,x,y,speed,angle --no-step-log true --no-warnings true

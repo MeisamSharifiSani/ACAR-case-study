@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fcd-export>
+    <timestep time="0.00">
+        <vehicle id="v0" x="0.0" y="0.0" speed="10.0" angle="90.0"/>
+        <vehicle id="v1" x="100.0" y="0.0" speed="20.0" angle="0.0"/>
+    </timestep>
+    <timestep time="0.10">
+        <vehicle id="v0" x="1.0" y="0.0" speed="10.0" angle="90.0"/>
+        <vehicle id="v1" x="100.0" y="2.0" speed="20.0" angle="0.0"/>
+        <vehicle id="v2" x="50.0" y="50.0" speed="15.0" angle="180.0"/>
+    </timestep>
+    <timestep time="0.20">
+        <vehicle id="v0" x="2.0" y="0.0" speed="10.0" angle="90.0"/>
+    </timestep>
+</fcd-export>

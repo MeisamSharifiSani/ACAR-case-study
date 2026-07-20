@@ -1,0 +1,96 @@
+GEO:
+  generated:
+    safety: 9000
+    nonsafety: 1847
+  delivered:
+    safety: 4936
+    nonsafety: 1020
+  pdr_total: 0.5490919148151563
+  pdr_safety: 0.5484444444444444
+  deadline_ratio_safety: 0.5484444444444444
+  mean_delay_ms: 8.461978956746991
+  p95_delay_ms: 17.63392239914845
+  mean_hops: 2.0742108797850904
+  drops:
+    void: 60
+    retx: 4831
+    hop_budget: 0
+  energy_j:
+    data: 1.9945639731585885
+    retx: 1.5223851463212157
+    control: 8.978680417359978
+  energy_per_delivered_mj: 2.098
+  tx_attempts: 35253
+  runtime_s: 3.7
+CA-H:
+  generated:
+    safety: 9000
+    nonsafety: 1772
+  delivered:
+    safety: 7864
+    nonsafety: 1555
+  pdr_total: 0.8743965837356108
+  pdr_safety: 0.8737777777777778
+  deadline_ratio_safety: 0.8737777777777778
+  mean_delay_ms: 17.34870561327176
+  p95_delay_ms: 34.56651684307409
+  mean_hops: 4.389213292281559
+  drops:
+    void: 91
+    retx: 1162
+    hop_budget: 100
+  energy_j:
+    data: 4.6178351017666035
+    retx: 0.8890888875501102
+    control: 8.978680417359978
+  energy_per_delivered_mj: 1.5379
+  tx_attempts: 55200
+  runtime_s: 6.2
+ACAR-I1:
+  generated:
+    safety: 9000
+    nonsafety: 1824
+  delivered:
+    safety: 7676
+    nonsafety: 1546
+  pdr_total: 0.8519955654101996
+  pdr_safety: 0.8528888888888889
+  deadline_ratio_safety: 0.8528888888888889
+  mean_delay_ms: 11.927929440345656
+  p95_delay_ms: 23.166517830175977
+  mean_hops: 2.953697679462156
+  drops:
+    void: 109
+    retx: 1340
+    hop_budget: 153
+  energy_j:
+    data: 3.1268753369033977
+    retx: 0.9683008014543726
+    control: 8.978680417359978
+  energy_per_delivered_mj: 1.4177
+  tx_attempts: 41049
+  runtime_s: 8.5
+ACAR-I2:
+  generated:
+    safety: 9000
+    nonsafety: 1803
+  delivered:
+    safety: 7821
+    nonsafety: 1551
+  pdr_total: 0.8675367953346292
+  pdr_safety: 0.869
+  deadline_ratio_safety: 0.869
+  mean_delay_ms: 12.423103679982376
+  p95_delay_ms: 24.5692249498789
+  mean_hops: 3.0860008536064876
+  drops:
+    void: 93
+    retx: 1329
+    hop_budget: 9
+  energy_j:
+    data: 3.215963799266756
+    retx: 0.9644100399401834
+    control: 8.978680417359978
+  energy_per_delivered_mj: 1.4041
+  tx_attempts: 41903
+  runtime_s: 8.6

@@ -1,0 +1,48 @@
+GEO:
+  generated:
+    safety: 8000
+    nonsafety: 1600
+  delivered:
+    safety: 5904
+    nonsafety: 1195
+  pdr_total: 0.7394791666666667
+  pdr_safety: 0.738
+  deadline_ratio_safety: 0.738
+  mean_delay_ms: 2.2116495281025497
+  p95_delay_ms: 7.0
+  mean_hops: 1.8364558388505423
+  drops:
+    void: 1785
+    retx: 716
+    hop_budget: 0
+  energy_j:
+    data: 1.687493102884886
+    retx: 0.5336329061384137
+    control: 7.981049259875492
+  energy_per_delivered_mj: 1.4371
+  tx_attempts: 22264
+  runtime_s: 80.6
+CA-H:
+  generated:
+    safety: 8000
+    nonsafety: 1572
+  delivered:
+    safety: 6275
+    nonsafety: 1237
+  pdr_total: 0.7847889678228166
+  pdr_safety: 0.784375
+  deadline_ratio_safety: 0.784375
+  mean_delay_ms: 4.131323216187433
+  p95_delay_ms: 10.0
+  mean_hops: 3.610223642172524
+  drops:
+    void: 1822
+    retx: 199
+    hop_budget: 39
+  energy_j:
+    data: 3.3288956462939914
+    retx: 0.42319513700488914
+    control: 7.981049259875492
+  energy_per_delivered_mj: 1.5619
+  tx_attempts: 37610
+  runtime_s: 104.4

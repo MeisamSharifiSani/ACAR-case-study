@@ -1,0 +1,10 @@
+<routes>
+    <flow id="fEB" type="car" begin="0" end="700" period="0.7"
+          departLane="free" departSpeed="max">
+        <route edges="EB"/>
+    </flow>
+    <flow id="fWB" type="car" begin="0" end="700" period="0.7"
+          departLane="free" departSpeed="max">
+        <route edges="WB"/>
+    </flow>
+</routes>

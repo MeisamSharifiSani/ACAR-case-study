@@ -1,0 +1,4 @@
+<additional>
+    <vType id="car" carFollowModel="Krauss" laneChangeModel="LC2013"
+           speedFactor="normc(0.8,0.15,0.4,1.0)" departSpeed="max"/>
+</additional>

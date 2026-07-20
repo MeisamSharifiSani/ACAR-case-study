@@ -1,0 +1,15 @@
+scenario: highway
+n_vehicles: 80
+seed: 42
+sumo_version: SUMO 1.27.1
+commands:
+- C:\sumo-1.27.1\bin\netconvert.exe --node-files C:\acar-case-study\data\traces\highway_n80_seed42\hw.nod.xml
+  --edge-files C:\acar-case-study\data\traces\highway_n80_seed42\hw.edg.xml --no-turnarounds
+  true --output-file C:\acar-case-study\data\traces\highway_n80_seed42\net.net.xml
+- '[written directly] C:\acar-case-study\data\traces\highway_n80_seed42\routes.rou.xml
+  (two continuous inflows)'
+- C:\sumo-1.27.1\bin\sumo.exe --net-file C:\acar-case-study\data\traces\highway_n80_seed42\net.net.xml
+  --route-files C:\acar-case-study\data\traces\highway_n80_seed42\routes.rou.xml --additional-files
+  C:\acar-case-study\data\traces\highway_n80_seed42\vtypes.add.xml --begin 0 --end
+  700 --step-length 0.1 --max-num-vehicles 80 --seed 42 --fcd-output C:\acar-case-study\data\traces\highway_n80_seed42\trace.fcd.xml
+  --fcd-output.attributes id,x,y,speed,angle --no-step-log true --no-warnings true
