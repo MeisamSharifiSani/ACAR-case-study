@@ -1,7 +1,7 @@
 r"""
 Phase-4 final campaign runner (resumable; designed for overnight runs).
 
-Protocol (= Table VII):
+Protocol (= paper Table VI):
   Training : {SAC-B, ACAR-I1, ACAR-I2} x {urban, highway} x 5 training
              seeds (42..46), on the mid-density trace of each scenario.
   Eval     : {GEO, CA-H, SAC-B, ACAR-I1, ACAR-I2} x all densities x 20

@@ -4,7 +4,7 @@ Implements the shared forwarding architecture of the case study:
 every scheme scores neighbors with w . f_i (Eq. (3)) over the feature
 vector of Eq. (2); schemes differ ONLY in how w is produced.
 
-System-level abstractions (documented in Sec. VII-D):
+System-level abstractions (documented in Sec. VIII-D):
   * mobility frozen within one FCD step (100 ms; vehicles move <= ~3 m)
   * per-hop attempt = one sidelink slot (mu=1 -> 0.5 ms) incl. queueing
   * success iff post-fading SINR >= MCS0 threshold (link-to-system)

@@ -1,0 +1,27 @@
+{
+ "probe": {
+  "N1_delay_first": [
+   "delay-first (novel)",
+   "Minimize end-to-end delay for safety messages as much as possible, even at the cost of higher energy use or occasional lower reliability."
+  ]
+ },
+ "model": "qwen2.5:7b-instruct",
+ "temperature": 0.0,
+ "prompt_sha256": "31546062dbe75732c3c3c604570827af9379a6b792462e5fc6870367e9bfd917",
+ "raw_response": "{\"alpha\": [0.3, 0.7, 0.1, 0.9], \"gamma_min_db\": 6.0, \"h_max\": 8, \"pi_cls\": {\"safety\": 0.9, \"nonsafety\": 0.1}}",
+ "issues": [],
+ "phi": {
+  "alpha": [
+   0.15,
+   0.35,
+   0.05,
+   0.45
+  ],
+  "gamma_min_db": 6.0,
+  "h_max": 8,
+  "pi_cls": {
+   "safety": 0.9,
+   "nonsafety": 0.1
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "probe": {
+  "I1_para_a": [
+   "reliability-first (paraphrase A)",
+   "Reliability is what matters most here -- get safety messages through before their 100 ms deadline, and don't worry too much about how much energy that costs."
+  ]
+ },
+ "model": "qwen2.5:7b-instruct",
+ "temperature": 0.0,
+ "prompt_sha256": "138225df73ceb585e0ba390f3606ebf4a2d65a2666dab7f80c13943b7a833cb0",
+ "raw_response": "{\"alpha\": [0.25, 0.25, 0.25, 0.25], \"gamma_min_db\": 3.0, \"h_max\": 8, \"pi_cls\": {\"safety\": 1.0, \"nonsafety\": 0.3}}",
+ "issues": [],
+ "phi": {
+  "alpha": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "gamma_min_db": 3.0,
+  "h_max": 8,
+  "pi_cls": {
+   "safety": 0.7692307692307692,
+   "nonsafety": 0.23076923076923075
+  }
+ }
+}

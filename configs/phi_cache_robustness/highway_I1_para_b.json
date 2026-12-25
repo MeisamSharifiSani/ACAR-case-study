@@ -1,0 +1,27 @@
+{
+ "probe": {
+  "I1_para_b": [
+   "reliability-first (paraphrase B)",
+   "Prioritize dependable delivery of time-critical safety traffic. The 100 ms deadline must be respected; energy efficiency is not a primary objective."
+  ]
+ },
+ "model": "qwen2.5:7b-instruct",
+ "temperature": 0.0,
+ "prompt_sha256": "16278a5770e5440d4e33ef532702dfe9acd26e32fe0dc3130e151cc451b0ada9",
+ "raw_response": "{\"alpha\": [0.85, 0.1, 0.02, 0.03], \"gamma_min_db\": 6.0, \"h_max\": 8, \"pi_cls\": {\"safety\": 0.95, \"nonsafety\": 0.05}}",
+ "issues": [],
+ "phi": {
+  "alpha": [
+   0.85,
+   0.1,
+   0.02,
+   0.03
+  ],
+  "gamma_min_db": 6.0,
+  "h_max": 8,
+  "pi_cls": {
+   "safety": 0.95,
+   "nonsafety": 0.05
+  }
+ }
+}

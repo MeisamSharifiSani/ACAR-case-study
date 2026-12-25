@@ -9,7 +9,7 @@ Action : w in [0,1]^F over the FULL 5 features; for SAC-B the channel
 Reward : Eq. (4) with hand-set alpha in Phase 2 (LLM supplies it in
          Phase 3); the delivery term is credited retroactively to every
          transition of the packet's trajectory (trajectory-level credit).
-Hyperparameters follow the canonical SAC configuration (Table VII).
+Hyperparameters follow the canonical SAC configuration (Table VI).
 """
 
 from __future__ import annotations

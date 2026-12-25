@@ -1,4 +1,4 @@
-"""Cognitive module (Steps 1-5 of Sec. VII-B): intent -> validated Phi.
+"""Cognitive module (Steps 1-5 of Sec. VIII-B): intent -> validated Phi.
 
 Phi = {alpha[4], gamma_min_db, h_max, pi_cls}  (Eq. (1) of the paper)
 
@@ -23,7 +23,7 @@ import re
 import urllib.request
 from pathlib import Path
 
-# ---- feasible ranges (declared to the agent; final Table VII entry) ------- #
+# ---- feasible ranges (declared to the agent; final Table VI entry) ------- #
 FEASIBLE = {
     "alpha": (0.0, 1.0),          # per-component; L1-normalized after clip
     "gamma_min_db": (0.0, 12.0),

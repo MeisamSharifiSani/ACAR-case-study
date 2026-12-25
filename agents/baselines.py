@@ -1,5 +1,5 @@
 """Baseline policies = frozen weight vectors over the Eq. (2) features
-[sinr, etx(inv), progress, let, queue(inv)] — see Sec. VII-C.
+[sinr, etx(inv), progress, let, queue(inv)] — see Sec. VIII-C.
 
 GEO  : channel-ignored greedy geographic forwarding (progress only)
 CA-H : fixed equal weights over all features (channel-measured heuristic)
